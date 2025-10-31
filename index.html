@@ -1,0 +1,34 @@
+<html>
+
+<head></head>
+<title>class</title>
+
+<body>
+    <h1 id="a1"></h1>
+    <h1 id="a2"></h1>
+    <h1 id="a3"></h1>
+    <h1 id="a4"></h1>
+</body>
+<script>
+    class Book {
+        constructor(BookName, Color) {
+            this.BookName = BookName;
+            this.Color = Color
+        }
+        display() {
+            document.getElementById("a1").innerHTML = `The book name is ${this.BookName}`;
+            document.getElementById("a2").innerHTML = `The color of this book is ${this.Color}`
+        }
+    }
+    class Harry_Potter extends Book{
+        Harry() {
+            document.getElementById("a3").innerHTML = `The book name is ${this.BookName}`;
+            document.getElementById("a4").innerHTML = `The color of this book is ${this.Color}`
+        }
+    }
+    const obj2=new Harry_Potter("nameless","red")
+    obj2.Harry();
+    obj2.display();
+</script>
+
+</html>
